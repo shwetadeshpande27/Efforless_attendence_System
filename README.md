@@ -131,7 +131,7 @@ Walchand Institute of Technology, Solapur
 
 GitHub: https://github.com/shwetadeshpande27
 
-Portfolio: https://shwetadeshpande27.github.io/UIUX/
+deployment link: https://shwetadeshpande27.github.io/UIUX/
 
 LinkedIn: https://www.linkedin.com/in/shweta-deshpande-65b536358/
 
